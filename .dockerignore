@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+dev.db
+dev.db-journal
+.git
+.gitignore
+coverage
+test
+docker-compose.yml

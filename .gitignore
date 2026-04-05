@@ -1,0 +1,10 @@
+node_modules/
+dev.db
+dev.db-journal
+.env
+*.log
+coverage/
+dist/
+build/
+.prisma/
+
